@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Fotografías del dataset
+dataset/
+dataset_processed/
+
+# Modelos entrenados
+models/
+*.keras
+*.h5
+
+# Archivos temporales
+.DS_Store
+.env
+
+dataset_final/
+
+hand_landmaker.task
